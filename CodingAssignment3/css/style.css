@@ -1,0 +1,31 @@
+body{
+    color:#860097;
+    background-color: black;
+    font-family:courier;
+}
+h1, h2, h3{
+    color:#bc4cca
+}
+p{
+    color:#f3f582
+}
+
+ul, li{
+    color:#56ff6c
+}
+
+div
+section {
+
+  display: flex;
+   align-items: center;
+}
+header {
+  background: rgb(26, 26, 26);
+  height: 50px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 500px 100px;
+  grid-template-rows:    100px 100px 100px 10;
+}
